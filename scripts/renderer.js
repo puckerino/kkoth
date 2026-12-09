@@ -189,20 +189,35 @@ finalValue
 * ---------------------------------------------------------
 */
 
-function processLoops(
-node,
-item
-) {
+function processLoops(node, item) {
 
-const loops = getNodes(
-node,
-"[data-each]"
-).filter(loop => {
+  const loops = [];
 
-return !loop.parentElement
-?.closest("[data-each]");
+  node.childNodes.forEach(child => {
 
-});
+    if (
+      child.nodeType === 1 &&
+      child.hasAttribute("data-each")
+    ) {
+
+      loops.push(child);
+
+    }
+
+    if (
+      child.nodeType === 1 &&
+      !child.hasAttribute("data-each")
+    ) {
+
+      loops.push(
+        ...child.querySelectorAll(
+          ":scope > [data-each]"
+        )
+      );
+
+    }
+
+  });
 
 loops.forEach(container => {
 
