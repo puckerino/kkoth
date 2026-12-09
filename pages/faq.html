@@ -5,15 +5,18 @@
 <div id="faq"></div>
 
 <template id="faq-template">
-<article class="faq">
-<h2 data-text="pregunta"></h2>
-<div class="prose" data-text="respuesta"></div>
-<ul class="tags" data-each="tags" data-empty="Sin tags" data-empty-tag="li">
-<template>
-<li data-text="this"></li>
-</template>
-</ul>
-</article>
+  <article class="faq">
+    <a data-attr-href="link.url" data-default-href="https://kaelkoth.foroactivo.com" target="_blank" rel="noopener noreferrer">
+      LINK
+    </a>
+    <h2 data-text="pregunta"></h2>
+    <div class="prose" data-text="respuesta"></div>
+    <ul data-each="tags" data-empty="Sin tags" data-empty-tag="li">
+      <template>
+        <li data-text="this"></li>
+      </template>
+    </ul>
+  </article>
 </template>
 
 
