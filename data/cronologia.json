@@ -1,0 +1,22 @@
+[
+  {
+    "fecha": {
+      "day": 1,
+      "season": "Tempesta",
+      "year": 1002
+    },
+    "titulo": "Título",
+    "suceso": "Lorem",
+    "tags": ["tag", "tag", "tag"],
+    "temas": [
+      {
+        "name": "Titulo del tema",
+        "url": "#"
+      },
+      {
+        "name": "Otro título",
+        "url": "#"
+      }
+    ]
+  }
+]
