@@ -55,7 +55,14 @@ function processTextBindings(
   getNodes(
     node,
     "[data-text]"
-  ).forEach(element => {
+  )
+  .filter(
+    element =>
+      !element.hasAttribute(
+        "data-rendered-loop"
+      )
+  )
+  .forEach(element => {
 
     const value = getValue(
       item,
@@ -79,7 +86,14 @@ function processAttributeBindings(
   getNodes(
     node,
     "*"
-  ).forEach(element => {
+  )
+  .filter(
+    element =>
+      !element.hasAttribute(
+        "data-rendered-loop"
+      )
+  )
+  .forEach(element => {
 
     [...element.attributes]
       .forEach(attribute => {
@@ -126,14 +140,18 @@ function processAttributeBindings(
         ) {
 
           if (finalValue) {
+
             element.setAttribute(
               htmlAttribute,
               ""
             );
+
           } else {
+
             element.removeAttribute(
               htmlAttribute
             );
+
           }
 
           return;
@@ -175,11 +193,11 @@ function processLoops(
 
     const templates =
       [...container.children]
-        .filter(
-          child =>
-            child.tagName ===
-            "TEMPLATE"
-        );
+      .filter(
+        child =>
+          child.tagName ===
+          "TEMPLATE"
+      );
 
     const template =
       templates.find(
@@ -260,6 +278,24 @@ function processLoops(
         childItem
       );
 
+      if (
+        typeof clone.querySelectorAll ===
+        "function"
+      ) {
+
+        clone
+          .querySelectorAll("*")
+          .forEach(element => {
+
+            element.setAttribute(
+              "data-rendered-loop",
+              ""
+            );
+
+          });
+
+      }
+
       fragment.append(
         clone
       );
@@ -307,7 +343,10 @@ function renderData({
       templateId
     );
 
-  if (!template || !container) {
+  if (
+    !template ||
+    !container
+  ) {
     return;
   }
 
