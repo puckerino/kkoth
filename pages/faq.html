@@ -4,7 +4,20 @@
 
 <div id="faq"></div>
 
-<script src="https://puckerino.github.io/kkoth/scrips/renderer.js"></script>
+  <template id="faq-template">
+    <article class="faq">
+      <h2 data-text="pregunta"></h2>
+      <div class="prose" data-text="respuesta"></div>
+      <ul data-each="tags">
+        <template>
+          <li data-text="this"></li>
+        </template>
+      </ul>
+    </article>
+  </template>
+
+
+<script src="https://puckerino.github.io/kkoth/scripts/renderer.js"></script>
 
 <script>
 renderFromJson({
