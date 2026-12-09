@@ -2,18 +2,21 @@
     {
         "pregunta": "¿Es Kaelkoth el nombre del continente o del mundo?",
         "respuesta": "Kaelkoth es el nombre del mundo en su conjunto, el equivalente a lo que para nosotros sería la Tierra. No es el nombre de un continente concreto, sino del mundo conocido. En cuanto al mapa, lo que aparece actualmente no representa necesariamente todo el mundo, ni todos los continentes, por lo que pueden existir otras tierras, regiones o territorios más allá de los que conocemos hasta ahora. Además, Kaelkoth no solo da nombre al mundo, sino también a su creador. Aunque normalmente se le conoce simplemente como el Creador, el verdadero nombre del dragón es Kælkoth, y el mundo recibió su nombre en su honor.",
-        "link": "https://kaelkoth.foroactivo.com/t6562p25-dudas#77024",
+        "link": {
+            "url": "https://kaelkoth.foroactivo.com/t6562p25-dudas#77024"
+        },
         "tags": [
             "creador",
             "mundo"
         ]
-
     },
 
     {
         "pregunta": "¿Cómo se puede acceder a Noctum?",
         "respuesta": "Acceder a Noctum es algo extremadamente complicado, ya que se trata de una ciudad creada por y para las diosas de la noche, y su acceso está reservado principalmente a los Nocheterna. Estos no tienen acceso a Noctum únicamente por su condición, sino porque sus almas pertenecen a las diosas. Esto quiere decir que, cuando mueran, sus almas no se las lleva Aleria, sino que pasan a formar parte de los dominios de las diosas de la noche.",
-        "link": "https://kaelkoth.foroactivo.com/t6562p50-dudas#78327",
+        "link": {
+            "url": "https://kaelkoth.foroactivo.com/t6562p50-dudas#78327"
+        },
         "tags": [
             "noctum",
             "nocheterna",
@@ -22,18 +25,18 @@
             "muerte",
             "alma"
         ]
-
     },
 
     {
         "pregunta": "¿Cuando empezó a resquebrajarse la Luna?",
         "respuesta": "La Luna comenzó su ciclo con normalidad el día 1 de verano y fue avanzando como siempre hasta llegar al día 15, la noche de luna llena. Sin embargo, desde entonces no ha vuelto a cambiar de fase: permanece permanentemente llena y, además, ha comenzado a aparecer una grieta en su superficie, visible desde el mundo.",
-        "link": "https://kaelkoth.foroactivo.com/t6562p50-dudas#78417",
+        "link": {
+            "url": "https://kaelkoth.foroactivo.com/t6562p50-dudas#78417"
+        },
         "tags": [
             "luna",
             "lunnera",
             "evento"
         ]
-
     }
 ]
